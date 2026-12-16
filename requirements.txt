@@ -1,0 +1,15 @@
+# Compatible Django 5.2 (LTS) et 6.0 — le même fichier sert en local et sur Render.
+Django>=5.2,<6.1
+djangorestframework>=3.16
+django-cors-headers>=4.4
+Pillow>=10.4
+
+# Production (Render)
+gunicorn>=22.0
+whitenoise>=6.7
+dj-database-url>=2.2
+psycopg2-binary>=2.9
+python-dotenv>=1.0
+
+# Stockage durable des images (uniquement utilisé si CLOUDINARY_URL est défini)
+cloudinary>=1.40
